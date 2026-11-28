@@ -1,0 +1,11 @@
+{
+  "name": "themesdev-ui",
+  "displayName": "themes.dev UI",
+  "version": "1.0.0",
+  "description": "Search and install themes.dev shadcn/ui blocks, components and page templates (MCP server) and use them the way they were designed (skill).",
+  "author": { "name": "themes.dev", "url": "https://www.themes.dev/?ref=claude-plugin" },
+  "homepage": "https://www.themes.dev/ai/skills/?ref=claude-plugin",
+  "repository": "https://github.com/themesdev/agent-skills",
+  "license": "MIT",
+  "keywords": ["shadcn", "ui", "tailwind", "react", "astro", "mcp", "design"]
+}

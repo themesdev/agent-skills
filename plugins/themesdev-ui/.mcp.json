@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "themesdev": {
+      "type": "http",
+      "url": "https://www.themes.dev/mcp"
+    }
+  }
+}

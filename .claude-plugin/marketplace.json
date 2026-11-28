@@ -1,0 +1,14 @@
+{
+  "name": "themesdev",
+  "owner": { "name": "themes.dev", "url": "https://www.themes.dev/?ref=claude-marketplace" },
+  "metadata": { "description": "shadcn/ui blocks, components and design rules from themes.dev." },
+  "plugins": [
+    {
+      "name": "themesdev-ui",
+      "source": "./plugins/themesdev-ui",
+      "description": "Search and install themes.dev shadcn/ui blocks, components and page templates through the themes.dev MCP server, with the design rules that tell Claude how the blocks fit together.",
+      "category": "development",
+      "tags": ["shadcn", "ui", "tailwind", "react", "astro", "mcp"]
+    }
+  ]
+}
